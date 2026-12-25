@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-gpu-info",
+    "01-window",
+    "02-triangle",
+    "03-buffers",
+    "04-textures",
+    "05-uniforms",
+    "06-depth",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+wgpu = "31"
+winit = "0.30"
+pollster = "0.4"
+bytemuck = { version = "1", features = ["derive"] }
+glam = "0.32"
+env_logger = "0.11"
+log = "0.4"
+image = { version = "0.25", default-features = false, features = ["png"] }

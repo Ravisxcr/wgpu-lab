@@ -1,0 +1,17 @@
+[package]
+name = "lesson-06-depth"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "06-depth"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+winit.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+glam.workspace = true
+env_logger.workspace = true
+log.workspace = true

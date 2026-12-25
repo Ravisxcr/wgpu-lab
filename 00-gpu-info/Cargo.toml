@@ -1,0 +1,14 @@
+[package]
+name = "lesson-00-gpu-info"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "00-gpu-info"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+pollster.workspace = true
+env_logger.workspace = true
+log.workspace = true

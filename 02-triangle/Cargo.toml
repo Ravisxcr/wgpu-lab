@@ -1,0 +1,15 @@
+[package]
+name = "lesson-02-triangle"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "02-triangle"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+winit.workspace = true
+pollster.workspace = true
+env_logger.workspace = true
+log.workspace = true
