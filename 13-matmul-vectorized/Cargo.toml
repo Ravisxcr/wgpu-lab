@@ -1,0 +1,15 @@
+[package]
+name = "lesson-13-matmul-vectorized"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "13-matmul-vectorized"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+env_logger.workspace = true
+log.workspace = true

@@ -8,6 +8,19 @@ members = [
     "04-textures",
     "05-uniforms",
     "06-depth",
+    "07-compute-hello",
+    "08-matmul-naive",
+    "09-matmul-tiled",
+    "10-reductions-activations",
+    "11-mini-mlp-inference",
+    "12-gpu-timestamps",
+    "13-matmul-vectorized",
+    "14-tensor-strided",
+    "15-conv2d-layernorm",
+    "16-autograd-train",
+    "17-instancing-lighting",
+    "18-offscreen-shadows",
+    "19-compute-particles-indirect",
 ]
 
 [workspace.package]

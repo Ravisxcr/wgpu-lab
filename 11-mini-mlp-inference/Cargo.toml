@@ -1,0 +1,15 @@
+[package]
+name = "lesson-11-mini-mlp-inference"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "11-mini-mlp-inference"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+env_logger.workspace = true
+log.workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "lesson-07-compute-hello"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "07-compute-hello"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+env_logger.workspace = true
+log.workspace = true

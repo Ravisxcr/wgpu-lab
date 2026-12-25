@@ -1,0 +1,15 @@
+[package]
+name = "lesson-15-conv2d-layernorm"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "15-conv2d-layernorm"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+env_logger.workspace = true
+log.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "lesson-17-instancing-lighting"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "17-instancing-lighting"
+path = "src/main.rs"
+
+[dependencies]
+wgpu.workspace = true
+winit.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+glam.workspace = true
+env_logger.workspace = true
+log.workspace = true
